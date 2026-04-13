@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kontakt – Baumpflege Conrad München</title>
+<meta name="description" content="Kontaktieren Sie Baumpflege Conrad GmbH im Großraum München. Kostenlose Beratung, unverbindliches Angebot.">
+<link rel="canonical" href="kontakt.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.contact-layout{display:grid;grid-template-columns:1fr 1.45fr;gap:80px;align-items:start}
+.contact-info-block{display:flex;flex-direction:column;gap:28px;margin-top:8px}
+.contact-info-item{display:flex;gap:16px;align-items:flex-start}
+.ci-icon{width:42px;height:42px;border-radius:50%;background:rgba(200,162,72,.14);
+  display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.ci-icon svg{width:18px;height:18px;stroke:var(--gold);fill:none;stroke-width:1.5;stroke-linecap:round}
+.ci-text h4{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;
+  color:rgba(255,255,255,.38);font-weight:500;margin-bottom:4px}
+.ci-text p,.ci-text a{font-size:15.5px;color:var(--white);line-height:1.55;
+  text-decoration:none;display:block}
+.ci-text a:hover{color:var(--gold-light)}
+.ci-text .sub{font-size:12px;color:rgba(255,255,255,.36);margin-top:2px}
+.form-card{background:var(--white);padding:46px 42px;border-radius:2px}
+.form-card h3{font-family:'Playfair Display',serif;font-size:26px;font-weight:700;
+  color:var(--green-dark);margin-bottom:6px}
+.form-card .form-sub{font-size:14.5px;color:var(--text-mid);margin-bottom:30px;
+  font-weight:300;line-height:1.6}
+.form-error{display:none;background:rgba(200,50,50,.08);border:1px solid rgba(200,50,50,.35);
+  padding:14px 18px;border-radius:3px;color:#8b2020;font-size:14px;margin-top:14px;line-height:1.6}
+.netlify-badge{display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;color:rgba(255,255,255,.35);margin-top:28px;letter-spacing:.04em}
+.netlify-badge svg{width:14px;height:14px;fill:rgba(255,255,255,.35)}
+@media(max-width:1024px){.contact-layout{grid-template-columns:1fr;gap:52px}}
+@media(max-width:640px){.form-card{padding:28px 20px}}
+</style>
+</head>
+<body>
+
+<header id="header">
+  <a href="index.html" class="logo">
+    <div class="logo-icon"><svg viewBox="0 0 48 56"><path d="M24 2C24 2 8 14 8 28c0 6.6 4.8 12 11 13.5V54h10V41.5C35.2 40 40 34.6 40 28 40 14 24 2 24 2z"/></svg></div>
+    <div class="logo-text"><div class="top">Baumpflege</div><div class="main">Conrad</div></div>
+  </a>
+  <nav>
+    <a href="baumpflege.html">Baumpflege</a>
+    <a href="baumkontrolle.html">Baumkontrolle</a>
+    <a href="baumfaellung.html">Baumfällung</a>
+    <a href="garten.html">Garten &amp; Forst</a>
+    <a href="team.html">Das Team</a>
+    <a href="kontakt.html">Kontakt</a>
+  </nav>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menü"><span></span><span></span><span></span></button>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="baumpflege.html" onclick="toggleMenu()">Baumpflege</a>
+  <a href="baumkontrolle.html" onclick="toggleMenu()">Baumkontrolle</a>
+  <a href="baumfaellung.html" onclick="toggleMenu()">Baumfällung</a>
+  <a href="garten.html" onclick="toggleMenu()">Garten &amp; Forstarbeit</a>
+  <a href="team.html" onclick="toggleMenu()">Das Team</a>
+  <a href="kontakt.html" onclick="toggleMenu()">Kontakt &amp; Impressum</a>
+</div>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="breadcrumb"><a href="index.html">Startseite</a><span>›</span>Kontakt</div>
+    <h1>Schreiben Sie<br>uns — wir freuen<br>uns auf <em>Sie</em></h1>
+    <p class="sub">Kostenlose Beratung, schnelle Antworten, persönlicher Service. Im Großraum München und Umgebung.</p>
+  </div>
+</div>
+
+<section class="section section-dark">
+  <div class="contact-layout">
+
+    <!-- Kontaktdaten links -->
+    <div>
+      <span class="section-tag">Direktkontakt</span>
+      <h2 class="section-title light" style="margin-bottom:36px">Kontaktdaten</h2>
+      <div class="contact-info-block">
+        <div class="contact-info-item">
+          <div class="ci-icon">
+            <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+          </div>
+          <div class="ci-text">
+            <h4>E-Mail</h4>
+            <a href="mailto:info@baumpflege-conrad.de" data-config="email">info@baumpflege-conrad.de</a>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="ci-icon">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.08 1.19 2 2 0 012.06.01H5a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92v2z"/></svg>
+          </div>
+          <div class="ci-text">
+            <h4>Telefon</h4>
+            <a href="tel:+49XXXXXXXXX" data-config="phone">+49 (0) XX – XXXXXXXX</a>
+            
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="ci-icon">
+            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div class="ci-text">
+            <h4>Einsatzgebiet</h4>
+            <p>Großraum München</p>
+            <span class="sub">Und Umgebung (ca. 50 km)</span>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="ci-icon">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <div class="ci-text">
+            <h4>Erreichbarkeit</h4>
+            <p>Mo–Fr: 7:00 – 18:00 Uhr</p>
+            <span class="sub">Sa: nach Vereinbarung</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Netlify Forms Badge -->
+      <div class="netlify-badge">
+        <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        Formular gesichert über Netlify Forms
+      </div>
+    </div>
+
+    <!-- Formular rechts -->
+    <div class="form-card anim">
+      <h3>Anfrage senden</h3>
+      <p class="form-sub">Beschreiben Sie Ihr Anliegen — wir melden uns innerhalb von 24 Stunden.</p>
+
+      <!--
+        ╔══════════════════════════════════════════════════╗
+        ║  NETLIFY FORMS — wie es funktioniert:           ║
+        ║                                                  ║
+        ║  1. data-netlify="true" → Netlify erkennt       ║
+        ║     das Formular automatisch beim Deploy         ║
+        ║                                                  ║
+        ║  2. name="kontakt" → so heißt das Formular      ║
+        ║     im Netlify-Dashboard (Site → Forms)          ║
+        ║                                                  ║
+        ║  3. Ausgefüllte Anfragen erscheinen unter:       ║
+        ║     netlify.com → dein Site → Forms → kontakt   ║
+        ║                                                  ║
+        ║  4. E-Mail-Benachrichtigung in Netlify           ║
+        ║     aktivieren: Site → Forms → Notifications    ║
+        ╚══════════════════════════════════════════════════╝
+      -->
+      <form
+        name="kontakt"
+        method="POST"
+        data-netlify="true"
+        data-netlify-honeypot="bot-field"
+        onsubmit="submitForm(event)"
+        novalidate
+      >
+        <!-- Pflichtfeld für Netlify -->
+        <input type="hidden" name="form-name" value="kontakt">
+        <!-- Honeypot gegen Spam (unsichtbar für echte Besucher) -->
+        <div style="display:none" aria-hidden="true">
+          <input type="text" name="bot-field" tabindex="-1" autocomplete="off">
+        </div>
+
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="name">Name *</label>
+            <input type="text" id="name" name="name" placeholder="Max Mustermann" required>
+          </div>
+          <div class="form-group">
+            <label for="email">E-Mail *</label>
+            <input type="email" id="email" name="email" placeholder="max@beispiel.de" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Telefon</label>
+            <input type="tel" id="phone" name="phone" placeholder="+49 89 123456">
+          </div>
+          <div class="form-group">
+            <label for="service">Gewünschte Leistung</label>
+            <select id="service" name="service">
+              <option value="">Bitte wählen…</option>
+              <option>Baumpflege</option>
+              <option>Baumkontrolle / Gutachten</option>
+              <option>Baumfällung</option>
+              <option>Garten- &amp; Forstarbeit</option>
+              <option>Sonstiges</option>
+            </select>
+          </div>
+          <div class="form-group full">
+            <label for="message">Ihre Nachricht *</label>
+            <textarea id="message" name="message" placeholder="Beschreiben Sie kurz Ihr Anliegen: Wie viele Bäume, welche Maßnahme, wo (Ort/Stadtteil)?&#10;&#10;Je mehr Details, desto besser können wir Ihnen weiterhelfen." required></textarea>
+          </div>
+          <div class="form-group full">
+            <p style="font-size:12.5px;color:var(--text-mid);line-height:1.6">
+              Mit dem Absenden stimmen Sie der Verarbeitung Ihrer Daten gemäß unserer
+              <a href="datenschutz.html" style="color:var(--green-bright)">Datenschutzerklärung</a> zu.
+            </p>
+          </div>
+          <div class="form-group full">
+            <button type="submit" class="btn-primary"
+              style="width:100%;padding:16px;font-size:13px;border:none;cursor:pointer;font-family:'Outfit',sans-serif">
+              Anfrage absenden →
+            </button>
+          </div>
+        </div>
+      </form>
+
+      <div class="form-success" id="form-success">
+        ✓ Ihre Anfrage wurde erfolgreich gesendet! Wir melden uns so schnell wie möglich bei Ihnen.
+      </div>
+      <div class="form-error" id="form-error"></div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><svg viewBox="0 0 48 56"><path d="M24 2C24 2 8 14 8 28c0 6.6 4.8 12 11 13.5V54h10V41.5C35.2 40 40 34.6 40 28 40 14 24 2 24 2z"/></svg></div>
+        <div class="logo-text"><div class="top">Baumpflege</div><div class="main">Conrad</div></div>
+      </a>
+      <p>Professionelle Baumpflege, Baumkontrolle und Baumfällung im Großraum München.</p>
+    </div>
+    <div class="footer-col"><h4>Leistungen</h4><ul>
+      <li><a href="baumpflege.html">Baumpflege</a></li>
+      <li><a href="baumkontrolle.html">Baumkontrolle</a></li>
+      <li><a href="baumfaellung.html">Baumfällung</a></li>
+      <li><a href="garten.html">Garten &amp; Forstarbeit</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Unternehmen</h4><ul>
+      <li><a href="team.html">Das Team</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+      <li><a href="impressum.html">Impressum</a></li>
+      <li><a href="datenschutz.html">Datenschutz</a></li>
+    </ul></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Baumpflege Conrad GmbH</span>
+    <span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span>
+  </div>
+</footer>
+
+<div id="cookie-banner">
+  <p>Wir verwenden Cookies. <a href="datenschutz.html">Mehr erfahren</a>.</p>
+  <div class="cookie-btns">
+    <button class="cookie-btn-decline" onclick="declineCookies()">Nur notwendige</button>
+    <button class="cookie-btn-accept" onclick="acceptCookies()">Alle akzeptieren</button>
+  </div>
+</div>
+
+<script src="site.config.js"></script>
+<script src="main.js"></script>
+<script>
+// Telefon-Link dynamisch setzen aus site.config.js
+var telLink = document.querySelector('a[href^="tel:"]');
+if(telLink && typeof SITE_CONFIG !== 'undefined'){
+  var clean = SITE_CONFIG.phone.replace(/[^+\d]/g,'');
+  telLink.href = 'tel:' + clean;
+}
+</script>
+</body>
+</html>

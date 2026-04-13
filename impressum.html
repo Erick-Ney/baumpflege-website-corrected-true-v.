@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Impressum – Baumpflege Conrad GmbH München</title>
+<meta name="robots" content="noindex,follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="canonical" id="canonical-url" href="impressum.html">
+<link rel="stylesheet" href="style.css">
+<style>
+.legal-body{max-width:760px;margin:0 auto}
+.legal-body h2{font-family:'Playfair Display',serif;font-size:21px;font-weight:700;color:var(--green-dark);
+  margin:38px 0 13px;padding-top:22px;border-top:1px solid var(--cream-dark)}
+.legal-body h2:first-child{margin-top:0;border-top:none;padding-top:0}
+.legal-body p{font-size:15px;color:var(--text-mid);line-height:1.82;margin-bottom:12px;font-weight:300}
+.legal-body a{color:var(--green-bright);text-decoration:none}
+.legal-body a:hover{text-decoration:underline}
+.notice-box{background:rgba(200,162,72,.1);border-left:3px solid var(--gold);
+  padding:16px 20px;margin:0 0 32px;border-radius:0 3px 3px 0}
+.notice-box p{font-size:13.5px;color:var(--text-dark);margin:0;font-style:italic}
+.fill{background:rgba(200,162,72,.15);padding:1px 6px;border-radius:2px;
+  font-style:italic;color:var(--green-mid);font-size:0.95em}
+</style>
+</head>
+<body>
+<header id="header">
+  <a href="index.html" class="logo">
+    <div class="logo-icon"><svg viewBox="0 0 48 56"><path d="M24 2C24 2 8 14 8 28c0 6.6 4.8 12 11 13.5V54h10V41.5C35.2 40 40 34.6 40 28 40 14 24 2 24 2z"/></svg></div>
+    <div class="logo-text"><div class="top">Baumpflege</div><div class="main">Conrad</div></div>
+  </a>
+  <nav>
+    <a href="baumpflege.html">Baumpflege</a>
+    <a href="baumkontrolle.html">Baumkontrolle</a>
+    <a href="baumfaellung.html">Baumfällung</a>
+    <a href="garten.html">Garten &amp; Forst</a>
+    <a href="team.html">Das Team</a>
+    <a href="kontakt.html">Kontakt</a>
+  </nav>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menü"><span></span><span></span><span></span></button>
+</header>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="baumpflege.html" onclick="toggleMenu()">Baumpflege</a>
+  <a href="baumkontrolle.html" onclick="toggleMenu()">Baumkontrolle</a>
+  <a href="baumfaellung.html" onclick="toggleMenu()">Baumfällung</a>
+  <a href="garten.html" onclick="toggleMenu()">Garten &amp; Forstarbeit</a>
+  <a href="team.html" onclick="toggleMenu()">Das Team</a>
+  <a href="kontakt.html" onclick="toggleMenu()">Kontakt &amp; Impressum</a>
+</div>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="breadcrumb"><a href="index.html">Startseite</a><span>›</span>Impressum</div>
+    <h1>Impressum</h1>
+    <p class="sub">Angaben gemäß § 5 TMG</p>
+  </div>
+</div>
+
+<section class="section section-cream">
+  <div class="legal-body">
+
+    <div class="notice-box">
+      <p>⚠️ Alle gelb markierten Felder müssen vor der Veröffentlichung mit Ihren echten Daten ersetzt werden.
+      Alles Weitere lässt sich zentral in <strong>site.config.js</strong> eintragen.
+      Ein unvollständiges Impressum kann abgemahnt werden.</p>
+    </div>
+
+    <h2>Angaben gemäß § 5 TMG</h2>
+    <p>
+      <strong data-config="company">Baumpflege Conrad GmbH</strong><br>
+      <span data-config="address" class="fill">→ Straße und Hausnummer in site.config.js eintragen</span><br>
+      <span data-config="zip" class="fill">→ PLZ</span> <span data-config="city">München</span><br>
+      <span data-config="country">Deutschland</span>
+    </p>
+
+    <h2>Kontakt</h2>
+    <p>
+      Telefon: <a href="#" data-config="phone" class="fill">→ Telefonnummer in site.config.js eintragen</a><br>
+      E-Mail: <a href="mailto:info@baumpflege-conrad.de" data-config="email">info@baumpflege-conrad.de</a>
+    </p>
+
+    <h2>Vertreten durch</h2>
+    <p>Geschäftsführer: <span data-config="legal.managing_director">Benjamin Conrad</span></p>
+
+    <h2>Registereintrag</h2>
+    <p>
+      Eingetragen im Handelsregister.<br>
+      Registergericht: <span data-config="legal.register_court">Amtsgericht München</span><br>
+      Registernummer: <span data-config="legal.register_number" class="fill">→ HRB-Nummer eintragen</span>
+    </p>
+
+    <h2>Umsatzsteuer-ID</h2>
+    <p>
+      Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG:<br>
+      <span data-config="legal.vat_id" class="fill">→ USt-ID eintragen</span>
+    </p>
+
+    <h2>Berufsbezeichnung und berufsrechtliche Regelungen</h2>
+    <p>
+      Berufsbezeichnung: Forstwirt, FLL-zertifizierter Baumkontrolleur<br>
+      Zuständige Kammer: <span data-config="legal.chamber">Handwerkskammer für München und Oberbayern</span><br>
+      Verliehen in: Deutschland
+    </p>
+
+    <h2>Berufshaftpflichtversicherung</h2>
+    <p>
+      <span class="fill">→ Name der Versicherung eintragen</span><br>
+      <span class="fill">→ Anschrift der Versicherung eintragen</span><br>
+      Geltungsraum der Versicherung: Deutschland
+    </p>
+
+    <h2>Online-Streitbeilegung (OS)</h2>
+    <p>Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung bereit:
+    <a href="https://ec.europa.eu/consumers/odr/" target="_blank" rel="noopener noreferrer">
+    https://ec.europa.eu/consumers/odr/</a>. Unsere E-Mail-Adresse finden Sie oben im Impressum.</p>
+    <p>Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer
+    Verbraucherschlichtungsstelle teilzunehmen.</p>
+
+    <h2>Haftung für Inhalte</h2>
+    <p>Als Diensteanbieter sind wir gemäß § 7 Abs. 1 TMG für eigene Inhalte auf diesen Seiten nach den
+    allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht
+    verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen.</p>
+
+    <h2>Haftung für Links</h2>
+    <p>Unser Angebot enthält Links zu externen Websites Dritter, auf deren Inhalte wir keinen Einfluss haben.
+    Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter verantwortlich.</p>
+
+    <h2>Urheberrecht</h2>
+    <p>Die durch die Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem deutschen
+    Urheberrecht. Die Vervielfältigung, Bearbeitung oder Verbreitung bedürfen der schriftlichen Zustimmung
+    des jeweiligen Autors.</p>
+
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><svg viewBox="0 0 48 56"><path d="M24 2C24 2 8 14 8 28c0 6.6 4.8 12 11 13.5V54h10V41.5C35.2 40 40 34.6 40 28 40 14 24 2 24 2z"/></svg></div>
+        <div class="logo-text"><div class="top">Baumpflege</div><div class="main">Conrad</div></div>
+      </a>
+      <p>Professionelle Baumpflege, Baumkontrolle und Baumfällung im Großraum München.</p>
+    </div>
+    <div class="footer-col"><h4>Leistungen</h4><ul>
+      <li><a href="baumpflege.html">Baumpflege</a></li>
+      <li><a href="baumkontrolle.html">Baumkontrolle</a></li>
+      <li><a href="baumfaellung.html">Baumfällung</a></li>
+      <li><a href="garten.html">Garten &amp; Forstarbeit</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Unternehmen</h4><ul>
+      <li><a href="team.html">Das Team</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+      <li><a href="impressum.html">Impressum</a></li>
+      <li><a href="datenschutz.html">Datenschutz</a></li>
+    </ul></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Baumpflege Conrad GmbH</span>
+    <span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span>
+  </div>
+</footer>
+<div id="cookie-banner">
+  <p>Wir verwenden Cookies. <a href="datenschutz.html">Mehr erfahren</a>.</p>
+  <div class="cookie-btns">
+    <button class="cookie-btn-decline" onclick="declineCookies()">Nur notwendige</button>
+    <button class="cookie-btn-accept" onclick="acceptCookies()">Alle akzeptieren</button>
+  </div>
+</div>
+<script src="site.config.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

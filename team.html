@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Das Team – Forstwirte &amp; Baumpfleger | Baumpflege Conrad München</title>
+<meta name="description" content="Das Team von Baumpflege Conrad: Ausgebildete Forstwirte, FLL-zertifizierter Baumkontrolleur und erfahrene Baumpfleger im Großraum München.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="canonical" id="canonical-url" href="team.html">
+<link rel="stylesheet" href="style.css">
+<style>
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.team-card{background:var(--white);border:1px solid var(--cream-dark);padding:0;overflow:hidden;border-radius:2px;transition:transform .2s,box-shadow .2s}
+.team-card:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(11,38,20,.12)}
+.team-photo{height:260px;background:var(--cream-dark);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.team-photo-placeholder{width:80px;height:80px;border-radius:50%;background:var(--green-mid);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:28px;font-weight:700;color:var(--white)}
+.team-body{padding:24px 24px 28px}
+.team-body h3{font-size:18px;font-weight:700;color:var(--green-dark);font-family:'Playfair Display',serif;margin-bottom:4px}
+.team-body .role{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--green-bright);font-weight:500;margin-bottom:14px}
+.team-body p{font-size:14px;color:var(--text-mid);line-height:1.7;font-weight:300}
+.qual-tag{display:inline-block;background:rgba(46,125,62,.1);color:var(--green-mid);font-size:11px;padding:4px 10px;border-radius:10px;margin:4px 4px 0 0;font-weight:500}
+.values-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2px}
+@media(max-width:1024px){.team-grid{grid-template-columns:repeat(2,1fr)}.values-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.team-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header id="header">
+  <a href="index.html" class="logo">
+    <div class="logo-icon"><svg viewBox="0 0 48 56"><path d="M24 2C24 2 8 14 8 28c0 6.6 4.8 12 11 13.5V54h10V41.5C35.2 40 40 34.6 40 28 40 14 24 2 24 2z"/></svg></div>
+    <div class="logo-text"><div class="top">Baumpflege</div><div class="main">Conrad</div></div>
+  </a>
+  <nav>
+    <a href="baumpflege.html">Baumpflege</a>
+    <a href="baumkontrolle.html">Baumkontrolle</a>
+    <a href="baumfaellung.html">Baumfällung</a>
+    <a href="garten.html">Garten &amp; Forst</a>
+    <a href="team.html">Das Team</a>
+    <a href="kontakt.html">Kontakt</a>
+  </nav>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menü"><span></span><span></span><span></span></button>
+</header>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="baumpflege.html" onclick="toggleMenu()">Baumpflege</a>
+  <a href="baumkontrolle.html" onclick="toggleMenu()">Baumkontrolle</a>
+  <a href="baumfaellung.html" onclick="toggleMenu()">Baumfällung</a>
+  <a href="garten.html" onclick="toggleMenu()">Garten &amp; Forstarbeit</a>
+  <a href="team.html" onclick="toggleMenu()">Das Team</a>
+  <a href="kontakt.html" onclick="toggleMenu()">Kontakt &amp; Impressum</a>
+</div>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="breadcrumb"><a href="index.html">Startseite</a><span>›</span>Das Team</div>
+    <h1>Menschen,<br>die Bäume<br><em>lieben</em></h1>
+    <p class="sub">Unser Team aus ausgebildeten Forstwirten und zertifizierten Baumpflegern steht für kompetente, naturnahe und nachhaltige Arbeit — mit persönlichem Einsatz bei jedem Auftrag.</p>
+  </div>
+</div>
+
+<section class="section section-cream">
+  <div class="section-header-row">
+    <div><span class="section-tag dark">Unser Team</span>
+    <h2 class="section-title dark">Die Menschen hinter Conrad</h2></div>
+  </div>
+  <div class="team-grid">
+    <div class="team-card anim">
+      <div class="team-photo"><div class="team-photo-placeholder">BC</div></div>
+      <div class="team-body">
+        <h3>Benjamin Conrad</h3>
+        <div class="role">Geschäftsführer &amp; Projektleitung</div>
+        <p>Ausgebildeter Forstwirt und FLL-zertifizierter Baumkontrolleur mit über 15 Jahren Berufserfahrung. Spezialist für Problemfällungen, Baumgutachten und Kronenpflege.</p>
+        <div style="margin-top:14px">
+          <span class="qual-tag">Forstwirt</span>
+          <span class="qual-tag">FLL-Baumkontrolleur</span>
+          <span class="qual-tag">SKT Kletterer</span>
+        </div>
+      </div>
+    </div>
+    <div class="team-card anim">
+      <div class="team-photo"><div class="team-photo-placeholder">TM</div></div>
+      <div class="team-body">
+        <h3>Thomas Meier</h3>
+        <div class="role">Forstwirt &amp; Kletterer</div>
+        <p>Spezialist für Seilklettertechnik und Kronenpflegearbeiten. Langjährige Erfahrung in der Baumpflege von Privatgärten bis Parkanlagen.</p>
+        <div style="margin-top:14px">
+          <span class="qual-tag">Forstwirt</span>
+          <span class="qual-tag">SKT Kletterer</span>
+          <span class="qual-tag">Kettensägenführer</span>
+        </div>
+      </div>
+    </div>
+    <div class="team-card anim">
+      <div class="team-photo"><div class="team-photo-placeholder">MK</div></div>
+      <div class="team-body">
+        <h3>Markus Klein</h3>
+        <div class="role">Baumpfleger &amp; Gartenarbeit</div>
+        <p>Ausgebildeter Gärtner mit Schwerpunkt Baumpflege. Zuständig für Garten- und Forstarbeiten sowie Maschineneinsatz und Logistik.</p>
+        <div style="margin-top:14px">
+          <span class="qual-tag">Gärtner (Fachrichtung Baumpflege)</span>
+          <span class="qual-tag">Maschinenbedienung</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+</section>
+
+<section class="section section-dark">
+  <div style="text-align:center;margin-bottom:52px">
+    <span class="section-tag">Unsere Werte</span>
+    <h2 class="section-title light">Wofür wir stehen</h2>
+  </div>
+  <div class="values-grid">
+    <div class="card anim">
+      <h3>Fachkompetenz</h3>
+      <p>Ausgebildete Forstwirte und zertifizierte Fachkräfte — kein Laie legt Hand an Ihre Bäume.</p>
+    </div>
+    <div class="card anim">
+      <h3>Naturschutz</h3>
+      <p>Schonende Arbeit mit Respekt vor dem Lebensraum Baum — wir fällen nur, wenn es nötig ist.</p>
+    </div>
+    <div class="card anim">
+      <h3>Verlässlichkeit</h3>
+      <p>Pünktliche Ausführung, klare Kommunikation und vollständige Nachbearbeitung.</p>
+    </div>
+    <div class="card anim">
+      <h3>Transparenz</h3>
+      <p>Verständliche Erklärungen, ehrliche Beratung und faire Preise ohne versteckte Kosten.</p>
+    </div>
+  </div>
+</section>
+
+<div class="contact-bar">
+  <div><h3>Möchten Sie uns kennenlernen?</h3><p>Rufen Sie uns an oder schreiben Sie uns — wir freuen uns auf Ihre Anfrage.</p></div>
+  <a href="kontakt.html" class="btn-dark">Kontakt aufnehmen</a>
+</div>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><svg viewBox="0 0 48 56"><path d="M24 2C24 2 8 14 8 28c0 6.6 4.8 12 11 13.5V54h10V41.5C35.2 40 40 34.6 40 28 40 14 24 2 24 2z"/></svg></div>
+        <div class="logo-text"><div class="top">Baumpflege</div><div class="main">Conrad</div></div>
+      </a>
+      <p>Professionelle Baumpflege, Baumkontrolle und Baumfällung im Großraum München.</p>
+    </div>
+    <div class="footer-col"><h4>Leistungen</h4><ul>
+      <li><a href="baumpflege.html">Baumpflege</a></li>
+      <li><a href="baumkontrolle.html">Baumkontrolle</a></li>
+      <li><a href="baumfaellung.html">Baumfällung</a></li>
+      <li><a href="garten.html">Garten &amp; Forstarbeit</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Unternehmen</h4><ul>
+      <li><a href="team.html">Das Team</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+      <li><a href="impressum.html">Impressum</a></li>
+      <li><a href="datenschutz.html">Datenschutz</a></li>
+    </ul></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Baumpflege Conrad GmbH</span>
+    <span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span>
+  </div>
+</footer>
+<div id="cookie-banner">
+  <p>Wir verwenden Cookies. <a href="datenschutz.html">Mehr erfahren</a>.</p>
+  <div class="cookie-btns">
+    <button class="cookie-btn-decline" onclick="declineCookies()">Nur notwendige</button>
+    <button class="cookie-btn-accept" onclick="acceptCookies()">Alle akzeptieren</button>
+  </div>
+</div>
+<script src="site.config.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
